@@ -13,7 +13,7 @@ RUN CGO_ENABLED=0 GOOS=linux go build -a -installsuffix cgo -o /assets/check ./c
     CGO_ENABLED=0 GOOS=linux go build -a -installsuffix cgo -o /assets/in ./cmd/in && \
     CGO_ENABLED=0 GOOS=linux go build -a -installsuffix cgo -o /assets/out ./cmd/out
 
-FROM alpine:3.24
+FROM alpine:3.25
 
 # git: clone/merge/rebase PR checkouts; openssh-client: SSH remotes;
 # git-lfs: LFS checkouts; bash: for `fly intercept` into the container.
